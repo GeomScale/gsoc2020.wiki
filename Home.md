@@ -21,7 +21,7 @@ In short, each student selected for a GSoC project will get paid to work on a **
   
 ### Proposed Projects 
 
-See: [table of proposed coding projects]
+See: [table of proposed coding projects](https://github.com/GeomScale/gsoc2020/wiki/table-of-proposed-coding-projects)
 
 ### Status and Timeline
 
