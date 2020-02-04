@@ -30,7 +30,7 @@ This package will be a useful asset for **GeomScale** since it will broader the 
 
 ## Mentors
 
-Nikolaos Cheimarios <nixeimar at chemeng.ntua.gr> is an expert in multi scale modeling and computational chemistry, in particular scientific software development, numerical solution of partial differential equations, transport phenomena, non-linear phenomena, stochastic processes, molecular simulations and high performance computing (HPC) in CPU and GPU .
+Nikolaos Cheimarios <n.cheimarios at gmail.com> is an expert in multi scale modeling and computational chemistry, in particular scientific software development, numerical solution of partial differential equations, transport phenomena, non-linear phenomena, stochastic processes, molecular simulations and high performance computing (HPC) in CPU and GPU .
 
 Vissarion Fisikopoulos <vissarion.fisikopoulos at gmail.com> is an expert in mathematical software, computational geometry and optimization, and has previous GSOC mentoring experience with Boost C++ libraries (2016-2019) and the R-project (2018-2019).
 
