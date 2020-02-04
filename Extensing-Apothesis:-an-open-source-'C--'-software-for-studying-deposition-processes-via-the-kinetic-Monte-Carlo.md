@@ -9,11 +9,11 @@ Currently there is no generalized kinetic Monte Carlo (KMC) software for deposit
 These are the drawbacks and limitations that Apothesis tries to overcome.  Apothesis targets to be the first generalized deposition oriented software based on KMC that can handle complex processes in arbitrary surfaces.    
 
 References:
--[SPPARKS 2016] http://spparks.sandia.gov/
--[Zacros 2016] http://www.ucl.ac.uk/~ucecmst/software.html
--[KMClib 2014] Leetmaa M. and Skorodumova N.V. “KMCLib: A general framework for lattice kinetic Monte Carlo (KMC) simulations” Computer Physics Communications 185, 2340 (2014).
--[MMonCa 2016] http://www.materials.imdea.org/MMonCa
--[NASCAM 2016 ] https://www.unamur.be/sciences/physique/pmr/telechargement/logiciels/nascam
+1. [SPPARKS 2016] http://spparks.sandia.gov/
+2. [Zacros 2016] http://www.ucl.ac.uk/~ucecmst/software.html
+3. [KMClib 2014] Leetmaa M. and Skorodumova N.V. “KMCLib: A general framework for lattice kinetic Monte Carlo (KMC) simulations” Computer Physics Communications 185, 2340 (2014).
+4. [MMonCa 2016] http://www.materials.imdea.org/MMonCa
+5. [NASCAM 2016 ] https://www.unamur.be/sciences/physique/pmr/telechargement/logiciels/nascam
 
 
 ## Details of your coding project
