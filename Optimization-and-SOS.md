@@ -10,7 +10,7 @@ The second direction is about providing a state-of-the-art implementation for so
 For the first direction we will implement the homogeneous interior point algorithm for non-symmetric convex optimization from [B1] and [B2]. Use this optimization method to implement optimization over the cone
 of SOS polynomial [B3].
 There exists an implementation of both algorithms in Matlab [here](https://github.com/dpapp-github/alfonso).
-For the randomized algorithm for SDP, we will base 
+For the randomized algorithm for SDP, we will based on [B4] and on the current sampling routines of volesti. 
 
 References:
 
