@@ -20,9 +20,7 @@ References:
 The goal of the code project is to enable Apothesis to handle multicomponent species. That said, currently Apothesis can handle only one species; the one that is to be deposited. In order to generalize Apothesis and enable it to  handle surface reactions, it must first be able to handle multiple species in the computational domain. The tasks that have to be 
 
 * Develop the core classes that will handle multiple species. Each species will be able to participate in a certain, predefined number of processes. 
-* Develop the core classes that will treat surface reactions of the form  
-
-A -> S(solid) + (By products) ...
+* Develop the core classes that will treat surface reactions of the form: A -> B(solid) + (By products) ...
 
 * Test the development in a realistic but simple system (e.g. tungsten deposition). 
 * Write documentation and simple test cases. 
