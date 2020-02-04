@@ -7,7 +7,7 @@ Students, please look for a project that interests you in the table below. Befor
  [[MENTORS-COPY-THIS-TEMPLATE]]  |                          |           |
  [Monte Carlo integration](https://github.com/GeomScale/gsoc2020/wiki/Monte-Carlo-integration) |  V Fisikopoulos, PZD Martires | C++/R |
  [Sampling for constrained based modelling](https://github.com/GeomScale/gsoc2020/wiki/Sampling-for-constrained-based-modelling) |  V Fisikopoulos, A Chalkis, E Tsigaridas | C++/R |
- [Extensing apothesis: an open source C++ package for kinetic Monte Carlo](https://github.com/GeomScale/gsoc2020/wiki/Extensing-Apothesis:-an-open-source-'C--'-software-for-studying-deposition-processes-via-the-kinetic-Monte-Carlo) | N Cheimarios, V Fisikopoulos | C++ | 
+ [Apothesis: an open source C++ package for kinetic Monte Carlo](https://github.com/GeomScale/gsoc2020/wiki/Apothesis:-an-open-source-'C--'-software-for-studying-deposition-processes-via-the-kinetic-Monte-Carlo) | N Cheimarios, V Fisikopoulos | C++ | 
  [Efficient MCMC sampling based on the ULD](https://github.com/GeomScale/gsoc2020/wiki/Efficient-MCMC-sampling-based-on-the-underdamped-Langevin-diffusion) | A Chalkis, Z Zafeirakopoulos | C++/R | 
 [New software to compute and illustrate the portfolios' return and volatility distributions](https://github.com/GeomScale/gsoc2020/wiki/New-software-to-compute-and-illustrate-the-portfolios'-return-and-volatility-distributions) | A Chalkis, V Fisikopoulos, E Tsigaridas | C++/R | 
 
