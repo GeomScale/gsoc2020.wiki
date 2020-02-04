@@ -1,7 +1,7 @@
 Welcome to the GeomScale Google Summer of Code wiki! 
 
 This wiki will be the central hub of information regarding the **GeomScale** participation in the Google Summer of Code (GSoC) 2020. Administrators are Vissarion Fisikopoulos 
-(<vissarion.fisikopoulos@gmail.com>) and Apostolos Chalkis (<achalkis@di.uoa.gr>). 
+(<vissarion.fisikopoulos@gmail.com>) and Apostolos Chalkis (<tolis.chal@gmail.com>). 
 
 Everyone who wants to participate in Google Summer of Code with **GeomScale** should:
 - read the [GSoC Overview](https://github.com/boostorg/boost/wiki/Google-Summer-of-Code%3A-Overview) and [Google FAQ](https://developers.google.com/open-source/gsoc/faq) so you know how GSoC works,
