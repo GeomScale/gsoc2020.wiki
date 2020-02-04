@@ -1,21 +1,21 @@
 ## Overview 
 
-mplement the homogeneous interior point algorithm for non-symmetric convex optimization from [B1] and [B2].
-Use this optimization method to implement optimization over the cone
-of SOS polynomial [B3].
+The projects targets in two directions in optimization. The first one considers optimization over the Sum-Of-Squares (SOS). A classical approach it to represent your problem as an semidefinite program (SDP) and solve the latter using a state-of-the-art solver. However, this approach increases a lot the number of variables, hence it is better to optimize directly in the SOS cone. 
 
-There exists an implementation of both algorithms in Matlab
-https://github.com/dpapp-github/alfonso
+The second direction is about providing a state-of-the-art implementation for solving SDP, based on sampling and randomized tools. As we can sample points independently, this approach should have an efficient parallel implementation.  
+
+## Related work
+
+
+For the first direction we will implement the homogeneous interior point algorithm for non-symmetric convex optimization from [B1] and [B2]. Use this optimization method to implement optimization over the cone
+of SOS polynomial [B3].
+There exists an implementation of both algorithms in Matlab [here](https://github.com/dpapp-github/alfonso)
 
 [B1] A. Skajaa and Y. Ye, A homogeneous interior-point algorithm for nonsymmetric convex conic optimization, Mathematical Programming Ser. A, 150 (2015), pp. 391-422. https://doi.org/10.1007/s10107-014-0773-1
 
 [B2] D. Papp and S. Yıldız. On “A homogeneous interior-point algorithm for nonsymmetric convex conic optimization”. https://arxiv.org/abs/1712.00492
 
 [B3] Papp, D; Yildiz, S: Sum-of-squares optimization without semidefinite programming. SIAM Journal on Optimization 29(1), 2019, pp. 822-851. 
-
-## Related work
-
-What other software, libraries or packages with similar functionality already exist? What are their limitations that your project will overcome?
 
 ## Details of your coding project
 
@@ -25,7 +25,7 @@ The code will be in C++ with R interfaces using `Rcpp`, following volesti struct
 
 ## Expected impact
 
-The projects ops to deliver the best and fastest software for computing/optimizing with sum-of-squares polynomials.  In addition, it will provide GeomScale with state-of-the-art randomized solver for semi-definite programming, that will comparable and in many case faster that traditional SDP solvers.
+The projects opts to deliver the best and fastest software for computing/optimizing with sum-of-squares polynomials.  In addition, it will provide GeomScale with state-of-the-art randomized solver for semi-definite programming, that will comparable and in many case faster that traditional SDP solvers.
 
 ## Mentors
 
