@@ -29,7 +29,10 @@ MENTORS: please explain how this project will affect the **GeomScale** project, 
 
 ## Mentors
 
-MENTORS: fill in names, affiliations and contact details. Each project needs 2 mentors. 
+- [Vissarion Fisikopoulos](https://vissarion.github.io) <vissarion.fisikopoulos at gmail.com> is an international expert in mathematical software, computational geometry and optimization, and has previous GSOC mentoring experience with Boost C++ libraries (2016-2017) and the R-project (2017).
+
+- [Elias Tsigaridas](https://www-polsys.lip6.fr/~elias) <elias.tsigaridas at inria.fr> is an expert in computational nonlinear algebra and geometry with experience in mathematical software. He has contributed to the implementation, in C and C++, of several solving algorithms for various open source computer algebra libraries and has previous GSOC mentoring experience with the R-project (2019).
+
 
 Students, please contact both mentors below after completing at least one of the tests below.
 
@@ -37,12 +40,9 @@ Students, please contact both mentors below after completing at least one of the
 
 Students, please do one or more of the following tests before contacting the mentors above.
 
-MENTORS: write several tests that potential students can do to demonstrate their capabilities for this particular project.
-
-*e.g.*
-- Easy: something simple, e.g. download, compile and run a simple example with a library.
-- Medium: something a bit more complicated. Solve a simple issue in a library, write a script or small part of code for some simple functionality.
-- Hard: implement some core functionality.
+- Easy: compile and run VolEsti. Solve this issue https://github.com/GeomScale/volume_approximation/issues/8 Use the R extension to visualize sampling in a polytope.
+- Medium: implement the Dikin walk http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.153.7868&rep=rep1&type=pdf 
+Extent hit-and-run to sample from the boundary of the spectrahedron (feasible region of an SDP).
 
 ## Solutions of tests
 
