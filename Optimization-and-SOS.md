@@ -9,13 +9,18 @@ The second direction is about providing a state-of-the-art implementation for so
 
 For the first direction we will implement the homogeneous interior point algorithm for non-symmetric convex optimization from [B1] and [B2]. Use this optimization method to implement optimization over the cone
 of SOS polynomial [B3].
-There exists an implementation of both algorithms in Matlab [here](https://github.com/dpapp-github/alfonso)
+There exists an implementation of both algorithms in Matlab [here](https://github.com/dpapp-github/alfonso).
+For the randomized algorithm for SDP, we will base 
+
+References:
 
 [B1] A. Skajaa and Y. Ye, [A homogeneous interior-point algorithm for nonsymmetric convex conic optimization](https://web.stanford.edu/~yyye/nonsymmhsdimp.pdf), Mathematical Programming Ser. A, 150 (2015), pp. 391-422. 
 
 [B2] D. Papp and S. Yıldız. On “A homogeneous interior-point algorithm for nonsymmetric convex conic optimization”. https://arxiv.org/abs/1712.00492
 
 [B3] Papp, D; Yildiz, S: [Sum-of-squares optimization without semidefinite programming](https://arxiv.org/abs/1712.01792). SIAM Journal on Optimization 29(1), 2019, pp. 822-851. 
+
+[B4] Dabbene, Fabrizio, Pavel S. Shcherbakov, and Boris T. Polyak. [A randomized cutting plane method with probabilistic geometric convergence](http://www.optimization-online.org/DB_FILE/2008/12/2161.pdf) SIAM Journal on Optimization 20.6 (2010): 3185-3207.
 
 ## Details of your coding project
 
