@@ -25,7 +25,7 @@ The code will be in C++ with R interfaces using `Rcpp`, following volesti struct
 
 ## Expected impact
 
-MENTORS: please explain how this project will affect the **GeomScale** project, the open source community as well as the scientific software community.
+The projects ops to deliver the best and fastest software for computing/optimizing with sum-of-squares polynomials.  In addition, it will provide GeomScale with state-of-the-art randomized solver for semi-definite programming, that will comparable and in many case faster that traditional SDP solvers.
 
 ## Mentors
 
