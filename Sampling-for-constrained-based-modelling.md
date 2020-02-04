@@ -12,6 +12,7 @@ The project could be split in the following tasks:
 
 * The student should understand the theory and the algorithms for  constraint-based metabolic modelling reading the literature in the bonding period. 
 * Apply sampling methods implemented in [`volesti`](https://github.com/GeomScale/volume_approximation), e.g. Billiard walk and Coordinate HnR. 
+* Implement exponential sampling under a linear biological objective function.
 * Adapt and try the rounding algorithms in [`volesti`](https://github.com/GeomScale/volume_approximation). 
 * Implement useful methods from open-cobra to **Geomscale**
 * Implement R API
