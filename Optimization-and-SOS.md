@@ -11,11 +11,11 @@ For the first direction we will implement the homogeneous interior point algorit
 of SOS polynomial [B3].
 There exists an implementation of both algorithms in Matlab [here](https://github.com/dpapp-github/alfonso)
 
-[B1] A. Skajaa and Y. Ye, A homogeneous interior-point algorithm for nonsymmetric convex conic optimization, Mathematical Programming Ser. A, 150 (2015), pp. 391-422. https://doi.org/10.1007/s10107-014-0773-1
+[B1] A. Skajaa and Y. Ye, [A homogeneous interior-point algorithm for nonsymmetric convex conic optimization](https://web.stanford.edu/~yyye/nonsymmhsdimp.pdf), Mathematical Programming Ser. A, 150 (2015), pp. 391-422. 
 
 [B2] D. Papp and S. Yıldız. On “A homogeneous interior-point algorithm for nonsymmetric convex conic optimization”. https://arxiv.org/abs/1712.00492
 
-[B3] Papp, D; Yildiz, S: Sum-of-squares optimization without semidefinite programming. SIAM Journal on Optimization 29(1), 2019, pp. 822-851. 
+[B3] Papp, D; Yildiz, S: [Sum-of-squares optimization without semidefinite programming](https://arxiv.org/abs/1712.01792). SIAM Journal on Optimization 29(1), 2019, pp. 822-851. 
 
 ## Details of your coding project
 
