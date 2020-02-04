@@ -4,13 +4,14 @@
 
 ## Related work
 
-What other software, libraries or packages with similar functionality already exist? What are their limitations that your project will overcome?
+Currently there is no generalized kinetic Monte Carlo (KMC) code for deposition processes. Open source software based on the kMC method do exit for handling surface processes such as SPPARKS 2016, Zakros 2016 and KMCLib 2014. However, these codes are focused on catalysis and do not take into account the development of film morphology - a central feature of deposition processes - or refer to material destruction (MMonCa 2016). There are also software that take into account the film development (NASCAAM 2016) but they are very simplistic and cannot be used for complex processes such as the ones that modern technologies demand. These are the drawbacks and limitations that Apothesis tries to overcome by being the first generalized deposition oriented software based on KMC. 
 
 ## Details of your coding project
 
-What exactly do you want your student to code in the 3-month deadline?
+Apothesis currently cannot handle surface reactions. That said, the primary target of the code project is to enable Apothesis to handle surface reactions of the form:
 
-This is a new project to **GeomScale** and it is possible to use already developed sampling algorithms.  
+A -> S(solid) + By products ...
+
 The development will be in `C++`.
 
 ## Expected impact
