@@ -2,9 +2,9 @@
 
 The fast growth of asset management industry during the past few decades has highlighted the analysis of portfolio performance as an important aspect of modern finance. The main approaches for the score of a portfolio (e.g. Sortino ratio) suffer from various drawbacks. One of these is the identification of benchmark portfolios, while the formation of such portfolios remains controversial. Moreover, they suffer from significant estimation errors, which prevent any performance comparison to be significant.
 
-This project intends to provide efficient computations for the analysis of the  the distribution of portfolios’ returns, based on a new cross sectional score. The cross sectional score of a portfolio defined as the percentage of portfolios that a given allocation has outperformed. It will provide efficient implementations to compute exactly portfolios’ returns CDF and its PDF as well as the k-th moment of its distribution. Moreover, the same tools but for approximate computations are going to be implemented for the distribution of portfolios' volatility. 
+This project intends to provide efficient computations for the analysis of the  the distribution of portfolios’ returns, based on a new cross sectional score. The cross sectional score of a portfolio defined as the percentage of portfolios that a given allocation has outperformed, presented in [paper 1](https://ec.europa.eu/jrc/en/publication/cross-sectional-distribution-portfolios-returns). It will provide efficient implementations to compute exactly portfolios’ returns CDF and its PDF as well as the k-th moment of its distribution. Moreover, the same tools but for approximate computations are going to be implemented for the distribution of portfolios' volatility. 
 
-Last, this project aim to extend the functionality and efficiency of `volesti` to compute copulas as the joint distribution of return and volatility of portfolios in a given period of time. It is going to implement the framework presented in <> based on uniform sampling from the simplex, to detect financial crises in big stock markets.
+Last, this project aim to extend the functionality and efficiency of `volesti` to compute copulas as the joint distribution of return and volatility of portfolios in a given period of time. It is going to implement the framework presented in this [paper 2](https://arxiv.org/abs/1803.05861), based on uniform sampling from the simplex, to detect financial crises in big stock markets.
 
 ## Related work  
 
@@ -37,12 +37,7 @@ For both tests use the public data at  Use the public data at https://stanford.e
 
 - Advanced: Use `volesti` to compute and plot return-volatility copulas, on the given assets' returns, for the two following periods of time, a) 07/03/2007 − 31/05/2007 and b) 18/12/2008−13/03/2009. For the plots R library `plotly` is recommended. Comment on the results in few words.
 
-For the basic test use the paper [1] and for the advanced test the paper [2].
-
-[1] L. Cales, A. Chalkis, and I. Z. Emiris. On the cross-sectional distribution of portfolio returns.  Technical report, INRIA, 2019, https://ec.europa.eu/jrc/en/publication/cross-sectional-distribution-portfolios-returns
-
-[2] Calès, L., Chalkis, A., Emiris, I. Z., and Fisikopoulos, V. Practical volume computation of structured convex bodies, and an application to modeling portfolio dependencies and financial crises. Proc. Intern. Symp. Computational
-Geometry (SoCG), 2018, https://arxiv.org/abs/1803.05861
+For the basic test use the [paper 1](https://ec.europa.eu/jrc/en/publication/cross-sectional-distribution-portfolios-returns) and for the advanced test the [paper 2](https://arxiv.org/abs/1803.05861) .
 
 Students, please post a link to your test results here.
 
