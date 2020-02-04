@@ -18,13 +18,9 @@ References:
 
 ## Details of your coding project
 
-Currently Apothesis deals with only one species. That is very  
-
-Apothesis currently cannot handle surface reactions. That said, the primary target of the code project is to enable Apothesis to handle surface reactions of the form:
+Currently Apothesis deals with only one species but in order to import surface reactions processes, Apothesis must handle multicomponent species. That said, the primary target of the code project is to enable Apothesis to handle multicomponent species and in a secondary step to enable surface reactions of the form:
 
 A -> S(solid) + By products ...
-
-In order to achieve that, Apothesis needs to handle multi component species.  
 
 The development will be in `C++`.
 
