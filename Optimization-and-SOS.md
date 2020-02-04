@@ -19,9 +19,9 @@ What other software, libraries or packages with similar functionality already ex
 
 ## Details of your coding project
 
-What exactly do you want your student to code in the 3-month deadline?
-Will it be a new project to **GeomScale** or extend an existing one? Documentation needed? What about tests? 
-What is the proposed programming language? 
+The project splits to two (equal) parts. The first one concerns the implementation of an interior point algorithm over the cone of SOS polynomials and experiments against existing software.
+The second part consists of an implementation of a randomized algorithm for solving semidefinite programs. As we can treat SOS polynomials with SDP, we should also test the implementation of the first part, with this one.
+The code will be in C++ with R interfaces using `Rcpp`, following volesti structure. Basic documentation for the R version is required.
 
 ## Expected impact
 
@@ -41,8 +41,8 @@ Students, please contact both mentors below after completing at least one of the
 Students, please do one or more of the following tests before contacting the mentors above.
 
 - Easy: compile and run VolEsti. Solve this issue https://github.com/GeomScale/volume_approximation/issues/8 Use the R extension to visualize sampling in a polytope.
-- Medium: implement the Dikin walk http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.153.7868&rep=rep1&type=pdf 
-Extent hit-and-run to sample from the boundary of the spectrahedron (feasible region of an SDP).
+- Medium: Extent the hit-and-run algorithm to sample from the boundary of the spectrahedron (feasible region of an SDP).
+- Hard: Implement an interior point algorithm for linear programming.
 
 ## Solutions of tests
 
