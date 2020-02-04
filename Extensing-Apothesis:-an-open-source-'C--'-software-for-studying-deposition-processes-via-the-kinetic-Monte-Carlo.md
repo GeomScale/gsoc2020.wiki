@@ -43,9 +43,9 @@ Students, please do one or more of the following tests before contacting the men
 MENTORS: write several tests that potential students can do to demonstrate their capabilities for this particular project.
 
 *e.g.*
-- Easy: something simple, e.g. download, compile and run a simple example with a library.
-- Medium: something a bit more complicated. Solve a simple issue in a library, write a script or small part of code for some simple functionality.
-- Hard: implement some core functionality.
+- Easy: Download, compile and run Apothesis. Perform the simple test that is described in Apothesis. 
+- Medium: Write an arbitrary process class that returns its name. The class must contains only the necessary functions in order for Apothesis to compile and on runtime to print its name (i.g. "Hello I am MySurfaceReaction class") in the terminal. The class does not have to have any physical/chemical meaning.   
+- Hard: Create a sketch/highlights of your idea of how multicomponent species must be introduced in Apothesis. For this special case consider only absorption, diffusion and migration for the surface processes.  Create a flowchart taking into account the aforementioned processes and assume that only two species (A and B) are introduced. 
 
 ## Solutions of tests
 
