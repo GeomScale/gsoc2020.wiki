@@ -6,8 +6,6 @@ This project is about sampling from high dimensional log-concave distributions. 
 
 There are not any open source software to sample from a probability distribution by solving stochastic differential equations. Hence this implementation would be a prototype one and would aspire to be beyond fastest implementations. Besides the log-concave sampling problem the proposed framework can be used to solve any problem that involves simulating stochastic differential equations (SDEs). There are various open source software to solve a SDE but the proposed method guarantees fast computations, within arbitrarily small error and evolves only two gradient evaluations per iteration. So an additional outcome of this project would be an efficient SDE solver.
 
-What other software, libraries or packages with similar functionality already exist? What are their limitations that your project will overcome?
-
 ## Details of your coding project  
 
 The student has a) to implement a SDE solver when evaluations oracles are given for a strongly convex function and its gradient, b) to use this solver to sample from the corresponding log-concave distribution without truncation and c) to employ boundary reflections on the computed, by the SDE, trajectory to sample from polytopes. The proposed programming language is C++ because the implemented code will have to be added to `volesti` package and `GeomScale` project in general. Of course, the implementation will be based on the current software of `volesti`, so the basic geometrical concepts (polytopes, boundary reflections, other random walks) are ready to be used.
