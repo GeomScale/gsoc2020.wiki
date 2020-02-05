@@ -15,6 +15,7 @@ The main purpose of this project is to extent VolEsti’s functionality to handl
 * [Simple MC integration](https://en.wikipedia.org/wiki/Monte_Carlo_integration)
 * Implement a [more advanced](https://www.cc.gatech.edu/~vempala/acg/www/www/papers/integration.pdf) MC integration algorithm. 
 * Check-compare or implement well known MC integration algorithms e.g. [MISER](https://en.wikipedia.org/wiki/Monte_Carlo_integration#MISER_Monte_Carlo), [VEGAS](https://en.wikipedia.org/wiki/VEGAS_algorithm)
+* Examine possible integrations with [stan](https://mc-stan.org) a state-of-the-art  platform for statistical modelling and high-performance statistical computation.
 * Applications to [weighted model integration](https://pedrozudo.github.io/docs/aaai19/WMI_via_KC_AAAI_2019.pdf)
 * Write tests and documentation
 
