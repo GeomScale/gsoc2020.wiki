@@ -10,7 +10,7 @@ Students, please look for a project that interests you in the table below. Befor
  [Apothesis: an open source C++ package for kinetic Monte Carlo](https://github.com/GeomScale/gsoc2020/wiki/Apothesis:-an-open-source-'C--'-software-for-studying-deposition-processes-via-the-kinetic-Monte-Carlo) | N Cheimarios, V Fisikopoulos | C++ | 
  [Efficient MCMC sampling based on the ULD](https://github.com/GeomScale/gsoc2020/wiki/Efficient-MCMC-sampling-based-on-the-underdamped-Langevin-diffusion) | A Chalkis, Z Zafeirakopoulos | C++/R | 
 [New software to compute and illustrate the portfolios' return and volatility distributions](https://github.com/GeomScale/gsoc2020/wiki/New-software-to-compute-and-illustrate-the-portfolios'-return-and-volatility-distributions) | A Chalkis, V Fisikopoulos, E Tsigaridas | C++/R | 
-[Optimization and SOS](https://github.com/GeomScale/gsoc2020/wiki/Optimization-and-SOS) | A Chalkis, V Fisikopoulos, E Tsigaridas | C++/R | 
+[Optimization and SOS](https://github.com/GeomScale/gsoc2020/wiki/Optimization-and-SOS) | E Tsigaridas, V Fisikopoulos | C++/R | 
 
 
 All student applications will be discussed by the **GeomScale** mentor community, and proposals will be ranked considering factors such as quality, student's ability to successfully finish the project, and impact for the **GeomScale** project.  A finite number of slots will be granted to **GeomScale** by Google, if **GeomScale** is accepted as an org, thus only the best proposals will get chosen. This implies that it is possible that some ideas will not become GSoC projects even if they are supported by a good student application. 
