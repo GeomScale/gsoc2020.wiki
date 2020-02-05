@@ -35,6 +35,8 @@ of the tests below.
 
 - [Pedro Zuidberg Dos Martires](https://pedrozudo.github.io) <pedro.zuidbergdosmartires at cs.kuleuven.be> is an expert in probabilistic logic programming, knowledge compilation, symbolic inference and deep Bayesian modeling and contributor to various open source projects (`volesti` included).
 
+- [Samuel Kolb](https://www.kuleuven.be/wieiswie/en/person/00092538) <first name [dot] second name [at] kuleuven [dot] be> is an expert in Artificial Intelligence, Machine Learning and Constraint Learning with interests in symbolic and numerical integration and their applications. 
+
 ## Tests
 
 Students, please do one or more of the following tests before contacting the mentors above.
