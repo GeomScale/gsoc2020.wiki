@@ -39,8 +39,8 @@ Students, please do one or more of the following tests before contacting the men
 MENTORS: write several tests that potential students can do to demonstrate their capabilities for this particular project.
 
 - Easy: compile and run VolEsti. Use the R extension to visualize sampling in a polytope.
-- Medium: import the data from bigg.ucsd.edu/models/e_coli_core and create a polytope using R package volesti
-- Difficult: implement sampling from lower dimensional polytopes
+- Medium: import the data from bigg.ucsd.edu/models/e_coli_core and create a matrix in R
+- Hard: support lower dimensional polytopes in volesti and use existing methods to sample from them
 
 ## Solutions of tests
 
