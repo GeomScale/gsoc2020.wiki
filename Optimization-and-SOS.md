@@ -47,7 +47,7 @@ Students, please contact both mentors below after completing at least one of the
 
 Students, please do one or more of the following tests before contacting the mentors above.
 
-- Easy: compile and run VolEsti. Solve this issue https://github.com/GeomScale/volume_approximation/issues/8 Use the R extension to visualize sampling in a polytope.
+- Easy: compile and run VolEsti. Use the R extension to visualize sampling in a polytope.
 - Medium: Extent the hit-and-run algorithm to sample from the boundary of the spectrahedron (feasible region of an SDP).
 - Hard: Implement an interior point algorithm for linear programming.
 
