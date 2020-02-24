@@ -38,9 +38,9 @@ Students, please do one or more of the following tests before contacting the men
 
 MENTORS: write several tests that potential students can do to demonstrate their capabilities for this particular project.
 
-- Easy: compile and run VolEsti. Solve this issue https://github.com/GeomScale/volume_approximation/issues/8 Use the R extension to visualize sampling in a polytope.
-- Medium: implement the Dikin walk http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.153.7868&rep=rep1&type=pdf 
-Extent hit-and-run to sample from the boundary of the polytope.
+- Easy: compile and run VolEsti. Use the R extension to visualize sampling in a polytope.
+- Medium: import the data from bigg.ucsd.edu/models/e_coli_core and create a polytope using R package volesti
+- Difficult: implement sampling from lower dimensional polytopes
 
 ## Solutions of tests
 
