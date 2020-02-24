@@ -6,7 +6,7 @@ Students, please look for a project that interests you in the table below. Befor
 ---------------------------------|--------------------------|-----------|
  [[MENTORS-COPY-THIS-TEMPLATE]]  |                          |           |
  [Monte Carlo integration](https://github.com/GeomScale/gsoc2020/wiki/Monte-Carlo-integration) |  V Fisikopoulos, PZD Martires, S Kolb | C++/R |
- [Sampling for constrained based modelling](https://github.com/GeomScale/gsoc2020/wiki/Sampling-for-constrained-based-modelling) |  V Fisikopoulos, A Chalkis, E Tsigaridas | C++/R |
+ [High dimensional sampling with applications to structural biology](https://github.com/GeomScale/gsoc2020/wiki/High-dimensional-sampling-with-applications-to-structural-biology) |  V Fisikopoulos, A Chalkis, E Tsigaridas | C++/R |
  [Apothesis: an open source C++ package for kinetic Monte Carlo](https://github.com/GeomScale/gsoc2020/wiki/Apothesis:-an-open-source-'C--'-software-for-studying-deposition-processes-via-the-kinetic-Monte-Carlo) | N Cheimarios, V Fisikopoulos | C++ | 
  [Efficient MCMC sampling based on the ULD](https://github.com/GeomScale/gsoc2020/wiki/Efficient-MCMC-sampling-based-on-the-underdamped-Langevin-diffusion) | A Chalkis, Z Zafeirakopoulos | C++/R | 
 [Optimization and SOS](https://github.com/GeomScale/gsoc2020/wiki/Optimization-and-SOS) | E Tsigaridas, V Fisikopoulos,  F Rouillier  | C++/R | 
