@@ -43,8 +43,8 @@ of the tests below.
 Students, please do one or more of the following tests before contacting the mentors above.
 
 - Easy: compile and run `volesti`. Read the CRAN package [documentation](https://cran.rstudio.com/web/packages/volesti/volesti.pdf), generate a random H-polytope and compute its volume.
-- Medium: Use the R package [cubature](https://CRAN.R-project.org/package=cubature) to compute the integral of `f(x) = exp^{-a||x||^2}` over the cube `[-10,10]^n`, for various values of `a` and dimension `n` until it crashes.
-- Hard: Use `volesti` to approximate the same integrals as in previous test by [simple Monte Carlo integration](https://en.wikipedia.org/wiki/Monte_Carlo_integration) and by Gaussian sampling. Comment on the accuracy and run-time. 
+- Medium: Use the R package [cubature](https://CRAN.R-project.org/package=cubature) to compute the integral of `f(x) = exp^{-a||x||^2}` over the cube `[-1,1]^n`, for various values of `a` and dimension `n` until it crashes.
+- Hard: Use `volesti` to approximate the same integrals as in previous test by [simple Monte Carlo](https://en.wikipedia.org/wiki/Monte_Carlo_integration) based on uniform sampling and by Importance Sampling using multivariate spherical Gaussian. Comment on the accuracy and run-time. 
 
 Bonus: Generate a `100-dimensional` random H-polytope compute the largest inscribed ball (Chebychev ball) and let the center be the `x0`. Compute the integral of `f(x) = exp^{-a||x-x0||^2}` over the polytope for various values of `a`, `20` times each with both uniform and Gaussian sampling and take the average. Report the standard deviation for each experiment.
 
