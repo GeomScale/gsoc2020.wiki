@@ -42,12 +42,13 @@ of the tests below.
 
 Students, please do one or more of the following tests before contacting the mentors above.
 
-- Easy: compile and run VolEsti. Solve this issue https://github.com/GeomScale/volume_approximation/issues/8 Use the R extension to visualize sampling in a polytope.
-- Medium: implement the Dikin walk http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.153.7868&rep=rep1&type=pdf 
-Extent hit-and-run to sample from the boundary of the polytope.
-- Hard: add support to VolEsti to compute volumes for lower dimensional polytopes, e.g., a segment in the 3-dimensional space (for projects 1,2)
-Implement the optimization algorithm from www.optimization-online.org/DB_FILE/2008/12/2161.pdf (for project 3)
+- Easy: compile and run `volesti`. Read the CRAN package [documentation](https://cran.rstudio.com/web/packages/volesti/volesti.pdf), generate a random H-polytope and compute its volume.
+- Medium: Use the R package [cubature](https://CRAN.R-project.org/package=cubature) to compute the integral of `f(x) = exp^{-a||x||^2}` over the cube `[-10,10]^n`, for various values of `a` and dimension `n` until it crashes.
+- Hard: Use `volesti` to approximate the same integrals as in previous test by [simple Monte Carlo integration](https://en.wikipedia.org/wiki/Monte_Carlo_integration) and by Gaussian sampling. Comment on the accuracy and run-time. 
 
+Bonus: Generate a `100-dimensional` random H-polytope compute the largest inscribed ball (Chebychev ball) and let the center be the `x0`. Compute the integral of `f(x) = exp^{-a||x-x0||^2}` over the polytope for various values of `a`, `20` times each with both uniform and Gaussian sampling and take the average. Report the standard deviation for each experiment.
+
+IMPORTANT: For tips ask the mentors!
 
 ## Solutions of tests
 
