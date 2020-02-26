@@ -50,6 +50,7 @@ MENTORS: write several tests that potential students can do to demonstrate their
 - Hard: Create a sketch/highlights of your idea of how multicomponent species must be introduced in Apothesis. For this special case consider only absorption, diffusion and migration for the surface processes.  Create a flowchart taking into account the aforementioned processes and assume that only two species (A and B) are introduced. 
 
 ## Solutions of tests
+- Soumyajit Chakraborty, https://github.com/soumyajit1729, https://github.com/soumyajit1729/Apothesis (Easy task)
 
 Students, please post a link to your test results here.
 - EXAMPLE STUDENT 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.
