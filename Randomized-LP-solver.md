@@ -1,12 +1,12 @@
 ## Overview 
 
-The projects targets in a state-of-the-art implementation for solving LP, based on sampling and randomized tools. As we can sample points independently, this approach could have an efficient parallel implementation.  
+The project targets in a state-of-the-art implementation for solving LP, based on sampling and randomized tools. We are going to employ uniform and exponential sampling and various random walks to create a prototype implementation. In the sequel, the student has to make a list with all the open source LP solvers and to compare the run-times with our new solver.  
 This project is connected but still independent from [randomized SDP solver project](https://github.com/GeomScale/gsoc2020/wiki/Randomized-SDP-solver).
 
 ## Related work
 
-For the randomized algorithm for LP, we will based on [B1] and [B2] using the current sampling routines of volesti but also implementing new ones.  
-One of the most efficient open-source LP-solve solvers to day is [lp_solve](http://lpsolve.sourceforge.net/5.5/)
+For the randomized algorithm for LP, we will based on [B1] and [B2] using the current sampling routines of volesti but also implementing new ones and employ new algorithmic techniques.  
+We note that one of the most efficient open-source LP-solve solvers to day is [lp_solve](http://lpsolve.sourceforge.net/5.5/), which is also used in `volesti`.
 
 References:
 
@@ -41,7 +41,7 @@ Students, please contact both mentors below after completing at least one of the
 Students, please do one or more of the following tests before contacting the mentors above.
 
 - Easy: compile and run VolEsti. Use the R extension to visualize sampling in a polytope.
-- Medium: Implement randomized cutting plane method for LP and report performance benchmarks.
+- Medium: Implement randomized cutting plane method for LP using any of the random walks that are implemented in `volesti` and report performance benchmarks.
 - Hard: Try a prototype of simulating annealing algorithms for LP and report issues and difficulties.
 
 ## Solutions of tests
