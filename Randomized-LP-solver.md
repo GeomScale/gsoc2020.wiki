@@ -17,13 +17,12 @@ References:
 
 ## Details of your coding project
 
-The project contains two implementations of a randomized algorithms from [B1], [B2] for solving linear programs. 
-Comparison with existing open-source LP solvers like lp_solve. The student should study the availability and performance of current open-source LP solvers. The following links [1](https://www.gurobi.com/resource/switching-from-open-source/), [2](https://prod-ng.sandia.gov/techlib-noauth/access-control.cgi/2013/138847.pdf) are good starting points.
+The project contains (a) two implementations of a randomized algorithms from [B1], [B2] for solving linear programs, (b) some heuristics' implementations to make those algorithms competitive in practice and (c) comparison with existing open-source LP solvers like lp_solve. The student should study the availability and performance of current open-source LP solvers. The following links [1](https://www.gurobi.com/resource/switching-from-open-source/), [2](https://prod-ng.sandia.gov/techlib-noauth/access-control.cgi/2013/138847.pdf) are good starting points.
 The code will be in C++ with R interfaces using `Rcpp`, following volesti structure. Basic documentation for the R version is required.
 
 ## Expected impact
 
-The projects will provide GeomScale with state-of-the-art randomized solver for semi-definite programming, that will comparable and in many case faster that traditional LP solvers.
+The projects will provide GeomScale with state-of-the-art randomized solver for linear programs, that will be comparable and in many cases faster that existing and well known open source LP solvers.
 
 ## Mentors
 
