@@ -1,15 +1,15 @@
 ## Overview 
 
 The projects targets in optimization over the Sum-Of-Squares (SOS). A classical approach it to represent your problem as an semidefinite program (SDP) and solve the latter using a state-of-the-art solver. However, this approach increases a lot the number of variables, hence it is better to optimize directly in the SOS cone. 
-
-The second direction is about providing a state-of-the-art implementation for solving SDP, based on sampling and randomized tools. As we can sample points independently, this approach should have an efficient parallel implementation.  
+ 
 
 ## Related work
 
 
-For the first direction we will implement the homogeneous interior point algorithm for non-symmetric convex optimization from [B1] and [B2]. Use this optimization method to implement optimization over the cone
+The main goal is to implement the homogeneous interior point algorithm for non-symmetric convex optimization from [B1] and [B2]. Then we will use this tool to implement an optimization algorithm over the cone
 of SOS polynomial [B3].
 There exists an implementation of both algorithms in Matlab [here](https://github.com/dpapp-github/alfonso).
+We will also provide a comparison against existing tools for SOS optimization and writing a positive polynomial as an SOS.
 
 References:
 
@@ -45,6 +45,7 @@ Students, please do one or more of the following tests before contacting the men
 
 - Easy: compile and run VolEsti. Use the R extension to visualize sampling in a polytope.
 - Medium: Extent the hit-and-run algorithm to sample from the boundary of the spectrahedron (feasible region of an SDP).
+- Medium: Implement an algorithm based on SDP for writing a positive multivariate polynomial as SOS.
 - Hard: Implement an interior point algorithm for linear programming.
 
 ## Solutions of tests
