@@ -37,7 +37,7 @@ The projects opts to deliver the best and fastest software for computing/optimiz
 - [Elias Tsigaridas](https://www-polsys.lip6.fr/~elias) <elias.tsigaridas at inria.fr> is an expert in computational nonlinear algebra and geometry with experience in mathematical software. He has contributed to the implementation, in C and C++, of several solving algorithms for various open source computer algebra libraries and has previous GSOC mentoring experience with the R-project (2019).
 
 
-Students, please contact both mentors below after completing at least one of the tests below.
+Students, please contact the first and the third mentor after completing at least one of the tests below.
 
 ## Tests
 
