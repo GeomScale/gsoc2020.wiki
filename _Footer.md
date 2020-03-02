@@ -9,3 +9,7 @@ GitHub:Easy-task:  https://github.com/abhishek8764/Monte-Carlo-Integration
 Name: Soumyajit Chakraborty
 Email: soumyajit1729@gmail.com
 Task-Link(Easy Task of Apothesis): https://github.com/soumyajit1729/Apothesis
+
+Name:Abhishek Agrawal 
+Email:abhishekagrawal8764@gmail.com
+GitHub:Medium-task: https://github.com/abhishek8764/Monte-Carlo-Integration
