@@ -13,3 +13,8 @@ Task-Link(Easy Task of Apothesis): https://github.com/soumyajit1729/Apothesis
 Name:Abhishek Agrawal 
 Email:abhishekagrawal8764@gmail.com
 GitHub:Medium-task: https://github.com/abhishek8764/Monte-Carlo-Integration
+
+Name: Sunit Gautam
+Email: gsunit@iitk.ac.in, gautamsunit6206@gmail.com
+GitHub: https://github.com/gsunit/Monte-Carlo-Intergration
+Tasks completed: Easy, Medium
