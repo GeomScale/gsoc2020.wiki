@@ -5,3 +5,7 @@ GitHub:https://github.com/phoenixrao885/gsoc-monte-carlo-solutions
 Name:Abhishek Agrawal 
 Email:abhishekagrawal8764@gmail.com
 GitHub:Easy-task:  https://github.com/abhishek8764/Monte-Carlo-Integration
+
+Name: Soumyajit Chakraborty
+Email: soumyajit1729@gmail.com
+Task-Link(Easy Task of Apothesis): https://github.com/soumyajit1729/Apothesis
