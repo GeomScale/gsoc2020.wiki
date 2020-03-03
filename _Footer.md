@@ -18,3 +18,7 @@ Name: Sunit Gautam
 Email: gsunit@iitk.ac.in, gautamsunit6206@gmail.com
 GitHub: https://github.com/gsunit/Monte-Carlo-Intergration
 Tasks completed: Monte Carlo integration - Easy, Medium
+
+Name: Sharat Bhat
+Email: iamsharatbhat@gmail.com
+GitHub: https://github.com/Sharat-Bhat/GSoC_volesti
