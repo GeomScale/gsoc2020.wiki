@@ -30,3 +30,7 @@ GitHub: https://github.com/KunalKatiyar/GSoC_RandLP
 Name: Reyan Ahmed
 Email: abureyanahmed@email.arizona.edu
 GitHub: https://github.com/abureyanahmed/VolEsti_test
+
+Name:Abhishek Agrawal 
+Email:abhishekagrawal8764@gmail.com
+GitHub:Easy-task:  https://github.com/abhishek8764/A-comparative-study-of-uniform-high-dimensional-samplers
