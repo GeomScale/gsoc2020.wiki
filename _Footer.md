@@ -26,3 +26,7 @@ GitHub: https://github.com/Sharat-Bhat/GSoC_volesti
 Name: Kunal Katiyar
 Email: katiyarkunal2011@gmail.com
 GitHub: https://github.com/KunalKatiyar/GSoC_RandLP
+
+Name: Reyan Ahmed
+Email: abureyanahmed@email.arizona.edu
+GitHub: https://github.com/abureyanahmed/VolEsti_test
