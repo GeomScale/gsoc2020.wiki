@@ -34,3 +34,7 @@ GitHub: https://github.com/abureyanahmed/VolEsti_test
 Name:Abhishek Agrawal 
 Email:abhishekagrawal8764@gmail.com
 GitHub:Easy-task:  https://github.com/abhishek8764/A-comparative-study-of-uniform-high-dimensional-samplers
+
+Name: Sushovan Haldar
+Email: sushovan97@gmail.com
+Github: Easy task of using volesti : https://github.com/SushovanHaldar/geomscalecodes
