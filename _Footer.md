@@ -22,3 +22,7 @@ Tasks completed: Monte Carlo integration - Easy, Medium
 Name: Sharat Bhat
 Email: iamsharatbhat@gmail.com
 GitHub: https://github.com/Sharat-Bhat/GSoC_volesti
+
+Name: Kunal Katiyar
+Email: katiyarkunal2011@gmail.com
+GitHub: https://github.com/KunalKatiyar/GSoC_RandLP
