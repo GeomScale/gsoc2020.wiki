@@ -2,6 +2,10 @@ Name:Rohit
 Email:phoenixrao885@gmail.com
 GitHub:https://github.com/phoenixrao885/gsoc-monte-carlo-solutions
 
+Name: Prajwal Bagal
+Email: prajwalbagal99@gmail.com
+Github: https://github.com/Prajwalbagal/GeomScaleTest
+
 Name:Abhishek Agrawal 
 Email:abhishekagrawal8764@gmail.com
 GitHub:Easy-task:  https://github.com/abhishek8764/Monte-Carlo-Integration
