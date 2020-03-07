@@ -25,7 +25,7 @@ GitHub:Medium-task: https://github.com/abhishek8764/Monte-Carlo-Integration
 Name: Sunit Gautam
 Email: gsunit@iitk.ac.in, gautamsunit6206@gmail.com
 GitHub: https://github.com/gsunit/Monte-Carlo-Intergration
-Tasks completed: Monte Carlo integration - Easy, Medium
+Tasks completed: Monte Carlo integration - Easy, Medium, Hard
 
 Name: Sharat Bhat
 Email: iamsharatbhat@gmail.com
