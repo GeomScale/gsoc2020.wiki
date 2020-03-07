@@ -1,6 +1,7 @@
 Name:Rohit
 Email:phoenixrao885@gmail.com
 GitHub:https://github.com/phoenixrao885/gsoc-monte-carlo-solutions
+Test done :easy,medium,hard
 
 Name: Prajwal Bagal
 Email: prajwalbagal99@gmail.com
