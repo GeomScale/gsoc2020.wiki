@@ -47,3 +47,7 @@ GitHub:Easy-task:  https://github.com/abhishek8764/A-comparative-study-of-unifor
 Name: Sushovan Haldar
 Email: sushovan97@gmail.com
 Github: Easy task of using volesti : https://github.com/SushovanHaldar/geomscalecodes
+
+Name: Anastasios Sourpis
+Email: sourpisa@gmail.com
+Github: Apothesis : https://github.com/pithonas/Apothesis
