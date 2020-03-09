@@ -13,6 +13,7 @@ In short, each student selected for a GSoC project will get paid to work on a **
 
 - Mentors can [add projects](https://github.com/GeomScale/gsoc2020/wiki/table-of-proposed-coding-projects) to give ideas to students.
 - Students should look at the [list of projects](https://github.com/GeomScale/gsoc2020/wiki/table-of-proposed-coding-projects) to see if any project interests them. Before emailing project mentors, please do at least one project **test** and post a link to your solution on the proposal’s wiki page. Then email the project mentors to express your interest, and describe any prior experience. 
+- If a student can provide a link to a C++/R repository with at least 1,000 lines, non-coursework open source code this will definitely strengthen their application. Code should have been open sourced at least three months ago, and show a log of commits improving the library over time.
 - After opening communication with project mentors, each student must write an application with a detailed timeline, following this [application template](https://github.com/GeomScale/gsoc2020/wiki/application-template). Successful applications are shared with mentors for feedback before submission of a final application on [Google](https://summerofcode.withgoogle.com).
 - For real time communication students and mentors can use [gitter](https://gitter.im/GeomScale/community?utm_source=share-link&utm_medium=link&utm_campaign=share-link).  
 - If **GeomScale** is accepted as a GSoC project, Google will award a certain number of student slots.
