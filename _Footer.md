@@ -55,3 +55,7 @@ Github: Apothesis : https://github.com/pithonas/Apothesis
 Name: Daniel Pozo
 Email: danipozo@correo.ugr.es
 GitHub: https://github.com/danipozo/uld-test-solutions
+
+Name: Iasonas Nikolaou
+Email: iasonasnikolaou11@hotmail.com
+GitHub: (Easy task volesti) https://github.com/jasonNikolaou/GeomScale_gsoc
