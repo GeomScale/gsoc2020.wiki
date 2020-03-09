@@ -51,3 +51,7 @@ Github: Easy task of using volesti : https://github.com/SushovanHaldar/geomscale
 Name: Anastasios Sourpis
 Email: sourpisa@gmail.com
 Github: Apothesis : https://github.com/pithonas/Apothesis
+
+Name: Daniel Pozo
+Email: danipozo@correo.ugr.es
+GitHub: github.com/danipozo/uld-test-solutions
