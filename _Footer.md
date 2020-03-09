@@ -54,4 +54,4 @@ Github: Apothesis : https://github.com/pithonas/Apothesis
 
 Name: Daniel Pozo
 Email: danipozo@correo.ugr.es
-GitHub: github.com/danipozo/uld-test-solutions
+GitHub: https://github.com/danipozo/uld-test-solutions
