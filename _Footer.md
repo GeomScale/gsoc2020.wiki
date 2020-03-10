@@ -64,3 +64,7 @@ GitHub: (Easy task volesti) https://github.com/jasonNikolaou/GeomScale_gsoc
 Name: Fernando Martin
 Email: fdmartin92 (at) gmail (dot) com
 GitHub: https://github.com/fmartin92/GeomScale_MonteCarlo (All tasks corresponding to the Monte Carlo integration proposal)
+
+Name: Marios Papachristou
+Email: papachristoumarios [at) gmail (dot] com
+GitHub: https://github.com/papachristoumarios/geomscales-challenge (All challenges for ULD)
