@@ -59,3 +59,7 @@ GitHub: https://github.com/danipozo/uld-test-solutions
 Name: Iasonas Nikolaou
 Email: iasonasnikolaou11@hotmail.com
 GitHub: (Easy task volesti) https://github.com/jasonNikolaou/GeomScale_gsoc
+
+Name: Fernando Martin
+Email: fdmartin92 (at) gmail (dot) com
+GitHub: https://github.com/fmartin92/GeomScale_MonteCarlo (All tasks corresponding to the Monte Carlo integration proposal)
