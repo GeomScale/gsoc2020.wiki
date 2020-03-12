@@ -23,10 +23,10 @@ Name:Abhishek Agrawal
 Email:abhishekagrawal8764@gmail.com
 GitHub:Medium-task: https://github.com/abhishek8764/Monte-Carlo-Integration
 
-Name: Alexandros Manochis
-Email: alex.manochis@gmail.com
-Github:https://github.com/AlexManochis/volume_approximation/tree/gsoc20
-Project: A comparative study of uniform high dimensional samplers
+Name: Alexandros Manochis, 
+Email: alex.manochis@gmail.com, 
+Github: https://github.com/AlexManochis/volume_approximation/tree/gsoc20, 
+Project: A comparative study of uniform high dimensional samplers, 
 Tests completed: Easy, Medium, Hard
 
 Name: Sunit Gautam
