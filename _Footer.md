@@ -23,6 +23,11 @@ Name:Abhishek Agrawal
 Email:abhishekagrawal8764@gmail.com
 GitHub:Medium-task: https://github.com/abhishek8764/Monte-Carlo-Integration
 
+Name: Alexandros Manochis
+Email: alex.manochis@gmail.com
+Github:https://github.com/AlexManochis/volume_approximation/tree/gsoc20
+Tests completed: Easy, Medium, Hard
+
 Name: Sunit Gautam
 Email: gsunit@iitk.ac.in, gautamsunit6206@gmail.com
 GitHub: https://github.com/gsunit/Monte-Carlo-Intergration
