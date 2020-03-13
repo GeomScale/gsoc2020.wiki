@@ -74,3 +74,7 @@ GitHub: https://github.com/fmartin92/GeomScale_MonteCarlo (All tasks correspondi
 Name: Marios Papachristou
 Email: papachristoumarios [at) gmail (dot] com
 GitHub: https://github.com/papachristoumarios/geomscales-challenge (All challenges for ULD)
+
+Name: Eugenio Borghini
+Email: eugenusb@gmail.com
+GitHub: https://github.com/eugenusb/GeomScale_LP (Easy and medium test projects for the randomized LP solver)
