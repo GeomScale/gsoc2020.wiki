@@ -82,3 +82,8 @@ GitHub: https://github.com/papachristoumarios/geomscales-challenge (All challeng
 Name: Eugenio Borghini
 Email: eugenusb@gmail.com
 GitHub: https://github.com/eugenusb/GeomScale_LP (Easy and medium test projects for the randomized LP solver)
+
+Name: Muhammad Ali Nayeem
+Email: nayeem007@gmail.com
+GitHub: https://github.com/ali-nayeem
+Test: https://github.com/ali-nayeem/gsoc2020_rand_LP_solver
