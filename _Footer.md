@@ -87,3 +87,8 @@ Name: Muhammad Ali Nayeem
 Email: nayeem007@gmail.com
 GitHub: https://github.com/ali-nayeem
 Test: https://github.com/ali-nayeem/gsoc2020_rand_LP_solver
+
+Name: Bychkov Andrey
+Email: abychkov@edu.hse.ru
+GitHub: https://github.com/AndreyBychkov
+Test: https://github.com/AndreyBychkov/LIPA (Hard for Optimization and SOS)
