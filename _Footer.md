@@ -19,6 +19,10 @@ Name: Soumyajit Chakraborty
 Email: soumyajit1729@gmail.com
 Task-Link(Medium Task of Apothesis): https://github.com/soumyajit1729/Apothesis
 
+Name: Soumyajit Chakraborty
+Email: soumyajit1729@gmail.com
+Task-Link(Hard Task of Apothesis): https://docs.google.com/presentation/d/1mX4UA3x8cs6--aCZ_cN2ZNB6jr3eC7P5sbiEB92YEC0/edit?usp=sharing
+
 Name:Abhishek Agrawal 
 Email:abhishekagrawal8764@gmail.com
 GitHub:Medium-task: https://github.com/abhishek8764/Monte-Carlo-Integration
