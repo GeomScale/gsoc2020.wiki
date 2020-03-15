@@ -97,4 +97,4 @@ Name: Yuan Yuan
 Email: yzy0014@auburn.edu
 Github:https://github.com/yzy0014
 Test:https://github.com/yzy0014/GeomScale
-Test demo:https://rpubs.com/yzy0014/584976, https://rpubs.com/yzy0014/585064
+Test demo:https://rpubs.com/yzy0014/584976, https://rpubs.com/yzy0014/585064(High dimensional sampling with applications to structural biology)
