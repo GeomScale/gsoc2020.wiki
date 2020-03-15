@@ -69,7 +69,7 @@ GitHub: https://github.com/danipozo/uld-test-solutions
 
 Name: Iasonas Nikolaou
 Email: iasonasnikolaou11@hotmail.com
-GitHub: (Easy task volesti) https://github.com/jasonNikolaou/GeomScale_gsoc
+GitHub: (Easy and medium task, randomized LP) https://github.com/jasonNikolaou/GeomScale_gsoc
 
 Name: Fernando Martin
 Email: fdmartin92 (at) gmail (dot) com
