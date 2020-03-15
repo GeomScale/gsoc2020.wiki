@@ -92,3 +92,9 @@ Name: Bychkov Andrey
 Email: abychkov@edu.hse.ru
 GitHub: https://github.com/AndreyBychkov
 Test: https://github.com/AndreyBychkov/LIPA (Hard for Optimization and SOS)
+
+Name: Yuan Yuan
+Email: yzy0014@auburn.edu
+Github:https://github.com/yzy0014
+Test:https://github.com/yzy0014/GeomScale
+Test demo:https://rpubs.com/yzy0014/584976
