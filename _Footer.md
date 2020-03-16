@@ -98,3 +98,8 @@ Email: yzy0014@auburn.edu
 Github:https://github.com/yzy0014
 Test:https://github.com/yzy0014/GeomScale
 Test demo:https://rpubs.com/yzy0014/584976, https://rpubs.com/yzy0014/585064 (High dimensional sampling with applications to structural biology)
+
+Name: Haris Zafeiropoulos
+Email: haris-zaf@hcmr.gr
+Github:https://github.com/hariszaf/
+Test:https://hariszaf.github.io/gsoc2020/
