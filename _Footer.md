@@ -108,3 +108,8 @@ Name: Haris Zafeiropoulos
 Email: haris-zaf@hcmr.gr
 Github:https://github.com/hariszaf/
 Test:https://hariszaf.github.io/gsoc2020/
+
+Name: Mokhwa Lee
+Email: pos00102@gmail.com
+Github: https://github.com/Mokhwalee
+Test:  https://github.com/Mokhwalee/Exercise-Gsos
