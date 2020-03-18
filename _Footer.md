@@ -42,10 +42,10 @@ Email: gsunit@iitk.ac.in, gautamsunit6206@gmail.com
 GitHub: https://github.com/gsunit/Monte-Carlo-Intergration
 Tasks completed: Monte Carlo integration - Easy, Medium, Hard
 
-Name: Vaibhav Thakkar
-Email: vaibhav.thakkar.22.12.99@gmail.com
-GitHub: https://github.com/vaithak/GeomScale_LP
-Tasks completed: Randomized LP - Easy
+Name: Vaibhav Thakkar  
+Email: vaibhav.thakkar.22.12.99@gmail.com  
+GitHub: https://github.com/vaithak/GeomScale_LP  
+Tasks completed: Randomized LP - Easy, Medium, Hard  
 
 Name: Sharat Bhat
 Email: iamsharatbhat@gmail.com
