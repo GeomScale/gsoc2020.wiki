@@ -11,6 +11,10 @@ Name:Abhishek Agrawal
 Email:abhishekagrawal8764@gmail.com
 GitHub:Easy-task:  https://github.com/abhishek8764/Monte-Carlo-Integration
 
+Name: Divesh Kuamar
+Email: f20170875@pilani.bits-pilani.ac.in
+Task-Link(Easy Randomized LP solver): [https://github.com/diveshkr-code/Geomscale_Gsoc2020`](https://github.com/diveshkr-code/Geomscale_Gsoc2020)
+
 Name: Soumyajit Chakraborty
 Email: soumyajit1729@gmail.com
 Task-Link(Easy Task of Apothesis): https://github.com/soumyajit1729/Apothesis
