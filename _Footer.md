@@ -123,7 +123,4 @@ Name: Antonis Skarlatos
 Email: antonisskarlatosj@gmail.com  
 Github: https://github.com/Hepic/  
 Test: https://github.com/Hepic/Monte-Carlo-integration  
-(  
- Monte-Carlo-integration: easy, medium, hard, bonus  
- Languages used: R, C++
-)
+(Monte-Carlo-integration: easy, medium, hard, bonus, Languages used: R, C++)
