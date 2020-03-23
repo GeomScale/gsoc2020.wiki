@@ -131,7 +131,7 @@ Github: https://github.com/emmanouilidisk
 Test: https://github.com/emmanouilidisk/GeomScale_challenges
 (Challenges for Randomised LP Solver)
 
-Name: Imrane Belhadoa
-Email: Imrane.belhadia@polymtl.ca
+Name: Imrane Belhadia
+Email: imrane.belhadia@polymtl.ca
 Github:https://github.com/ImraneBELH
 Test: https://github.com/ImraneBELH/gsocEvaluation-MonteCarlo.git (Monte Carlo)
