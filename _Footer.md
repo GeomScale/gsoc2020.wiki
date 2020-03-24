@@ -114,9 +114,9 @@ Github:https://github.com/hariszaf/
 Test:https://hariszaf.github.io/gsoc2020/
 
 Name: Mokhwa Lee
-Email: pos00102@gmail.com OR mokhwa.lee@stonybrook.edu
-Github: https://github.com/Mokhwalee
-Test:  https://github.com/Mokhwalee/Exercise-Gsos
+Email: pos00102@gmail.com OR mokhwa.lee@stonybrook.edu  
+Github: https://github.com/Mokhwalee  
+Test:  https://github.com/Mokhwalee/Exercise-Gsos  
 ( Monte Carlo - Easy, Medium, Hard, Bonus )
 
 Name: Antonis Skarlatos  
