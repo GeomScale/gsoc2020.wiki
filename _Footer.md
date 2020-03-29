@@ -135,3 +135,8 @@ Name: Imrane Belhadia
 Email: imrane.belhadia@polymtl.ca
 Github:https://github.com/ImraneBELH
 Test: https://github.com/ImraneBELH/gsocEvaluation-MonteCarlo.git (Monte Carlo)
+
+Name: Repouskos Panagiotis
+Email: panagiotisrep@gmail.com
+Github: https://github.com/panagiotisrep/volume_approximation/tree/Optimization , https://github.com/panagiotisrep/volume_approximation/tree/SDP-cutting-plane
+Test: Randomized SDP solver (medium, hard)
