@@ -141,9 +141,9 @@ Email: panagiotisrep@gmail.com
 Github: https://github.com/panagiotisrep/volume_approximation/tree/Optimization , https://github.com/panagiotisrep/volume_approximation/tree/SDP-cutting-plane
 Test: Randomized SDP solver (medium, hard)
 
-Name: Mohammad Taufeeque
-Email: 9taufeeque9@gmail.com
-Github: https://github.com/taufeeque9
-Test: https://github.com/taufeeque9/GSoC_Randomized_SDP_Solver_Test
-(Easy and hard task for Randomized SDP Solver)
+Name: Mohammad Taufeeque<br/>
+Email: 9taufeeque9@gmail.com<br/>
+Github: https://github.com/taufeeque9<br/>
+Test: https://github.com/taufeeque9/GSoC_Randomized_SDP_Solver_Test<br/>
+(Easy and hard task for Randomized SDP Solver)<br/>
 
