@@ -147,8 +147,8 @@ Github: https://github.com/taufeeque9<br/>
 Test: https://github.com/taufeeque9/GSoC_Randomized_SDP_Solver_Test<br/>
 (Easy and hard task for Randomized SDP Solver)<br/>
 
-Name: Bento Natura
-Email: b.natura@lse.ac.uk
-Github: https://github.com/platformconclude/volume_approximation/tree/spectra_sampling
+Name: Bento Natura <br/>
+Email: b.natura@lse.ac.uk <br/>
+Github: https://github.com/platformconclude/volume_approximation/tree/spectra_sampling <br/>
 Test: Randomized SDP solver (medium)
 
