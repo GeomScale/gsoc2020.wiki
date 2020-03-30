@@ -150,7 +150,7 @@ Test: https://github.com/taufeeque9/GSoC_Randomized_SDP_Solver_Test<br/>
 Name: Bento Natura <br/>
 Email: b.natura@lse.ac.uk <br/>
 Github: https://github.com/platformconclude/volume_approximation/tree/spectra_sampling <br/>
-Test: Randomized SDP solver (medium)
+Test: Randomized SDP solver (medium) <br/>
 Github: https://github.com/platformconclude/simple_LP_IPM <br/> 
 Test: Interior point method for linear programming (IPM) <br/>
 
