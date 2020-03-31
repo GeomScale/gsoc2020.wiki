@@ -158,3 +158,7 @@ Test: Randomized SDP solver (medium) <br/>
 Github: https://github.com/platformconclude/simple_LP_IPM <br/> 
 Test: Interior point method for linear programming (IPM) <br/>
 
+Name: Ritwik Chakraborty <br/>
+Email: ritwikchakraborty.ritwik@gmail.com <br/>
+Github: https://github.com/ritwikchakraborty123 <br/>
+Test: :A comparative study of uniform high-dimensional samplers (medium) <br/>
