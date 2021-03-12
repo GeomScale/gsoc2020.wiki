@@ -161,4 +161,4 @@ Test: Interior point method for linear programming (IPM) <br/>
 Name: Ritwik Chakraborty <br/>
 Email: ritwikchakraborty.ritwik@gmail.com <br/>
 Github: https://github.com/ritwikchakraborty123 <br/>
-Test: :A comparative study of uniform high-dimensional samplers (medium) <br/>
+Test: :A comparative study of uniform high-dimensional samplers (medium) <br/> 
