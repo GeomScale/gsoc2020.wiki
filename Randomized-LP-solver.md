@@ -4,25 +4,18 @@ The project targets has two goals.
 The first is a state-of-the-art implementation for solving LP, based on sampling and randomized tools. We are going to employ uniform and exponential sampling and various random walks to create a prototype implementation. In the sequel, the student has to make a list with all the open source LP solvers and to compare the run-times with our new solver.  
 This project is connected but still independent from [randomized SDP solver project](https://github.com/GeomScale/gsoc2020/wiki/Randomized-SDP-solver).
 
-The second direction considers sampling techniques in non-convex optimization. The goal is to verify experimentally (and obtain additional insight) that in s certain setting the computational complexity  of  sampling  algorithms  scales  linearly  with dimension of the model
-while the complexity of optimization scales exponentially.
-
 ## Related work
 
 For the randomized algorithm for LP, we will based on [B1] and [B2] using the current sampling routines of volesti or their modifications, but also employ new algorithmic techniques.  
 We note that one of the most efficient open-source LP-solve solvers to day is [lp_solve](http://lpsolve.sourceforge.net/5.5/), which is also used in `volesti`.
 
-For non-convex optimization the paper of reference in our setting is [B3], but we should study [B4].
+
 
 References:
 
 [B1] Dabbene, Fabrizio, Pavel S. Shcherbakov, and Boris T. Polyak. [A randomized cutting plane method with probabilistic geometric convergence](http://www.optimization-online.org/DB_FILE/2008/12/2161.pdf) SIAM Journal on Optimization 20.6 (2010): 3185-3207.
 
 [B2] Adam Tauman Kalai, Santosh Vempala [Simulated Annealing for Convex Optimization](https://doi.org/10.1287/moor.1060.0194)  Mathematics of Operations Research Vol. 31, No. 2, 2006.
-
-[B3] Ma, Y. A., Chen, Y., Jin, C., Flammarion, N., & Jordan, M. I. (2019). Sampling can be faster than optimization. Proceedings of the National Academy of Sciences, 116(42), 20881-20885.
-
-[B4] Cheng, Xiang. "The Interplay between Sampling and Optimization." PhD diss., UC Berkeley, 2020.
 
 ## Details of your coding project
 
@@ -31,7 +24,7 @@ The code will be in C++ with R interfaces using `Rcpp`, following volesti struct
 
 ## Expected impact
 
-The projects will provide GeomScale with state-of-the-art randomized solver for linear programs, that will be comparable and in many cases faster that existing and well known open source LP solvers. It will also provide efficient implementation for sampling in non-convex domains.
+The projects will provide GeomScale with state-of-the-art randomized solver for linear programs, that will be comparable and in many cases faster that existing and well known open source LP solvers. 
 
 ## Mentors
 
